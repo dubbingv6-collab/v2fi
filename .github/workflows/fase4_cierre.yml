@@ -1,0 +1,42 @@
+name: Manual - Cierre
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Todos los workflows que escriben datos comparten grupo: nunca corren a la vez.
+concurrency:
+  group: xg-datos
+  cancel-in-progress: false
+
+jobs:
+  ejecutar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      ZONA_HORARIA: ${{ vars.ZONA_HORARIA }}
+      PERMITIR_XG_ESTIMADO: ${{ vars.PERMITIR_XG_ESTIMADO }}
+      GUARDAR_GIT: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install -r requirements.txt
+
+      - name: Identidad de git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - run: |
+          python cerrar_resultados.py && python -c "import almacen,sys; sys.exit(not almacen.guardar_en_git('manual: cerrar_resultados.py'))"
