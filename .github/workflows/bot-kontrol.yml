@@ -1,0 +1,24 @@
+
+name: Telegram Bot Kontrol
+
+on:
+  workflow_dispatch:
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bot kullanici adini bul
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getMe" | python3 -c '
+          import json, sys
+          data = json.load(sys.stdin)
+          if not data.get("ok"):
+              print("Token kontrolu basarisiz:", data.get("description"))
+              sys.exit(1)
+          print("Bot adi:", data["result"]["first_name"])
+          print("Bot kullanici adi: @" + data["result"]["username"])
+          '
+          
