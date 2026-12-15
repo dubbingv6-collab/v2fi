@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-14",
- "generado": "2026-12-14T11:28:23.842805+00:00",
- "total": 6,
+ "fecha": "2026-12-15",
+ "generado": "2026-12-15T04:59:49.282538+00:00",
+ "total": 7,
  "partidos": [
   {
    "fixture_id": "401879205",
@@ -107,6 +107,24 @@
    "favorito": "Besiktas",
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-14T08:08:28.566726+00:00",
+   "alertas_enviadas": [],
+   "snapshots": [],
+   "resultado_final": null
+  },
+  {
+   "fixture_id": "401940757",
+   "fecha_utc": "2026-12-17T00:30Z",
+   "liga_slug": "col.1",
+   "liga": "Liga BetPlay",
+   "liga_pais": "Colombia",
+   "local": "Atlético Bucaramanga",
+   "visitante": "Independiente Santa Fe",
+   "home_id": "6137",
+   "away_id": "5488",
+   "hora_utc": "00:30",
+   "favorito": "Atlético Bucaramanga",
+   "favorito_es_local": true,
+   "seleccionado_en": "2026-12-15T04:59:49.281613+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
    "resultado_final": null
