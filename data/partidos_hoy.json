@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-15",
- "generado": "2026-12-15T04:59:49.282538+00:00",
- "total": 7,
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16T01:04:36.127637+00:00",
+ "total": 5,
  "partidos": [
   {
    "fixture_id": "401879205",
@@ -40,24 +40,6 @@
    "resultado_final": null
   },
   {
-   "fixture_id": "401875032",
-   "fecha_utc": "2026-12-14T17:30Z",
-   "liga_slug": "ita.1",
-   "liga": "Serie A",
-   "liga_pais": "Italy",
-   "local": "Atalanta",
-   "visitante": "Genoa",
-   "home_id": "105",
-   "away_id": "3263",
-   "hora_utc": "17:30",
-   "favorito": "Atalanta",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-14T08:08:28.566712+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
-  },
-  {
    "fixture_id": "401874783",
    "fecha_utc": "2026-12-14T19:45Z",
    "liga_slug": "ita.1",
@@ -89,24 +71,6 @@
    "favorito": "Benfica",
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-14T08:08:28.566721+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
-  },
-  {
-   "fixture_id": "401888228",
-   "fecha_utc": "2026-12-14T17:00Z",
-   "liga_slug": "tur.1",
-   "liga": "Superliga Turca",
-   "liga_pais": "Turkey",
-   "local": "Gaziantep FK",
-   "visitante": "Besiktas",
-   "home_id": "20070",
-   "away_id": "1895",
-   "hora_utc": "17:00",
-   "favorito": "Besiktas",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-14T08:08:28.566726+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
    "resultado_final": null
