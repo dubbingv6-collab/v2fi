@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "generado": "2026-12-18T15:56:26.265493+00:00",
+ "generado": "2026-12-18T20:28:48.861975+00:00",
  "total": 41,
  "partidos": [
   {
@@ -17,8 +17,38 @@
    "favorito": "Bayern Munich",
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-17T01:54:54.965634+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
+   "alertas_enviadas": [
+    {
+     "tipo": "ampliacion",
+     "emoji": "🔵",
+     "minuto": "45'+4'",
+     "xg_home": 1.47,
+     "xg_away": 0.34,
+     "xg_diff_envio": 1.13,
+     "equipo_dominante": "home",
+     "grandes_ocasiones": {
+      "home": 0,
+      "away": 0
+     },
+     "goles_home_envio": 1,
+     "goles_away_envio": 0,
+     "enviada_en": "2026-12-18T20:28:48.856826+00:00",
+     "resuelta": false,
+     "resultado": null,
+     "fuente_xg": "coordenadas"
+    }
+   ],
+   "snapshots": [
+    {
+     "minuto": "45'+4'",
+     "xg_home": 1.47,
+     "xg_away": 0.34,
+     "goles_home": 1,
+     "goles_away": 0,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-18T20:28:48.857110+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -37,7 +67,10 @@
    "seleccionado_en": "2026-12-17T01:54:54.965657+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 2,
+    "goles_away": 6
+   }
   },
   {
    "fixture_id": "401874996",
@@ -54,7 +87,17 @@
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-17T01:54:54.965663+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "41'",
+     "xg_home": 0.8,
+     "xg_away": 0.89,
+     "goles_home": 0,
+     "goles_away": 2,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-18T20:28:48.857507+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -72,7 +115,17 @@
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-17T01:54:54.965673+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "72'",
+     "xg_home": 1.01,
+     "xg_away": 1.17,
+     "goles_home": 2,
+     "goles_away": 0,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-18T20:28:48.857806+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -122,11 +175,21 @@
    "home_id": "17544",
    "away_id": "5579",
    "hora_utc": "19:45",
-   "favorito": "Antwerp",
-   "favorito_es_local": true,
+   "favorito": "OH Leuven",
+   "favorito_es_local": false,
    "seleccionado_en": "2026-12-17T01:54:54.965685+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "43'",
+     "xg_home": 0.27,
+     "xg_away": 0.12,
+     "goles_home": 1,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-18T20:28:48.857989+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
