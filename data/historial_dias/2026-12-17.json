@@ -1,0 +1,17 @@
+[
+ {
+  "fixture_id": "401940757",
+  "fecha": "2026-12-17",
+  "liga": "Liga BetPlay",
+  "local": "Atlético Bucaramanga",
+  "visitante": "Independiente Santa Fe",
+  "goles_local": 1,
+  "goles_visitante": 3,
+  "xg_final_home": 4.46,
+  "xg_final_away": 6.38,
+  "favorito": "Atlético Bucaramanga",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ }
+]
