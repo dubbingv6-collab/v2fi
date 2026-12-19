@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19T22:27:44.941573+00:00",
+ "generado": "2026-12-19T22:29:44.913961+00:00",
  "total": 75,
  "partidos": [
   {
@@ -1663,7 +1663,10 @@
      "timestamp": "2026-12-19T22:27:44.940992+00:00"
     }
    ],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 1
+   }
   },
   {
    "fixture_id": "401888217",
