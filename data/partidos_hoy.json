@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19T04:58:48.709508+00:00",
+ "generado": "2026-12-19T10:51:15.904513+00:00",
  "total": 75,
  "partidos": [
   {
@@ -708,7 +708,35 @@
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-18T02:43:26.358008+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "17'",
+     "xg_home": 0.15,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-19T10:47:15.916927+00:00"
+    },
+    {
+     "minuto": "19'",
+     "xg_home": 0.15,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-19T10:49:15.892034+00:00"
+    },
+    {
+     "minuto": "21'",
+     "xg_home": 0.15,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-19T10:51:15.904096+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -776,8 +804,8 @@
    "home_id": "3610",
    "away_id": "4691",
    "hora_utc": "17:15",
-   "favorito": "Cercle Brugge KSV",
-   "favorito_es_local": true,
+   "favorito": "Zulte-Waregem",
+   "favorito_es_local": false,
    "seleccionado_en": "2026-12-18T02:43:26.358024+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
@@ -794,8 +822,8 @@
    "home_id": "22269",
    "away_id": "131235",
    "hora_utc": "19:45",
-   "favorito": "Lommel SK",
-   "favorito_es_local": true,
+   "favorito": "RAAL La Louvière",
+   "favorito_es_local": false,
    "seleccionado_en": "2026-12-18T02:43:26.358028+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
