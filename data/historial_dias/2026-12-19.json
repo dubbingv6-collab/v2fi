@@ -28,5 +28,108 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401879203",
+  "fecha": "2026-12-19",
+  "liga": "Premier League",
+  "local": "Brentford",
+  "visitante": "Newcastle United",
+  "goles_local": 1,
+  "goles_visitante": 4,
+  "xg_final_home": 2.07,
+  "xg_final_away": 1.81,
+  "favorito": "Brentford",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401882758",
+  "fecha": "2026-12-19",
+  "liga": "La Liga",
+  "local": "Sevilla",
+  "visitante": "Racing Santander",
+  "goles_local": 4,
+  "goles_visitante": 0,
+  "xg_final_home": 4.09,
+  "xg_final_away": 0.57,
+  "favorito": "Sevilla",
+  "favorito_es_local": true,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "21'",
+    "xg_home": 1.62,
+    "xg_away": 0.13,
+    "xg_diff_envio": 1.49,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 2,
+     "away": 0
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-19T13:23:16.259938+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "34'",
+    "xg_home": 2.08,
+    "xg_away": 0.17,
+    "xg_diff_envio": 1.91,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 3,
+     "away": 0
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-19T13:35:16.304725+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "50'",
+    "xg_home": 2.45,
+    "xg_away": 0.27,
+    "xg_diff_envio": 2.18,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 3,
+     "away": 0
+    },
+    "goles_home_envio": 2,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-19T14:11:16.370139+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 3
+ },
+ {
+  "fixture_id": "401888218",
+  "fecha": "2026-12-19",
+  "liga": "Superliga Turca",
+  "local": "Istanbul Basaksehir",
+  "visitante": "Erzurum BB",
+  "goles_local": 1,
+  "goles_visitante": 1,
+  "xg_final_home": 0.56,
+  "xg_final_away": 0.18,
+  "favorito": "Istanbul Basaksehir",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]
