@@ -1,0 +1,17 @@
+[
+ {
+  "fixture_id": "401938809",
+  "fecha": "2026-12-19",
+  "liga": "MLS",
+  "local": "Vancouver Whitecaps",
+  "visitante": "New England Revolution",
+  "goles_local": 1,
+  "goles_visitante": 0,
+  "xg_final_home": null,
+  "xg_final_away": null,
+  "favorito": "Vancouver Whitecaps",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ }
+]
