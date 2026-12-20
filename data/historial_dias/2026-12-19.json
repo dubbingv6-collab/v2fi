@@ -13,5 +13,20 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401888217",
+  "fecha": "2026-12-19",
+  "liga": "Superliga Turca",
+  "local": "Konyaspor",
+  "visitante": "Eyupspor",
+  "goles_local": 1,
+  "goles_visitante": 0,
+  "xg_final_home": 0.49,
+  "xg_final_away": 0.28,
+  "favorito": "Konyaspor",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]
