@@ -1,281 +1,8 @@
 {
- "fecha": "2026-12-19",
- "generado": "2026-12-19T22:58:04.840642+00:00",
- "total": 75,
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20T01:51:03.429150+00:00",
+ "total": 73,
  "partidos": [
-  {
-   "fixture_id": "401884700",
-   "fecha_utc": "2026-12-18T19:30Z",
-   "liga_slug": "ger.1",
-   "liga": "Bundesliga",
-   "liga_pais": "Germany",
-   "local": "Bayern Munich",
-   "visitante": "Werder Bremen",
-   "home_id": "132",
-   "away_id": "137",
-   "hora_utc": "19:30",
-   "favorito": "Bayern Munich",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-17T01:54:54.965634+00:00",
-   "alertas_enviadas": [
-    {
-     "tipo": "ampliacion",
-     "emoji": "🔵",
-     "minuto": "45'+4'",
-     "xg_home": 1.47,
-     "xg_away": 0.34,
-     "xg_diff_envio": 1.13,
-     "equipo_dominante": "home",
-     "grandes_ocasiones": {
-      "home": 0,
-      "away": 0
-     },
-     "goles_home_envio": 1,
-     "goles_away_envio": 0,
-     "enviada_en": "2026-12-18T20:28:48.856826+00:00",
-     "resuelta": true,
-     "resultado": "acierto",
-     "fuente_xg": "coordenadas"
-    }
-   ],
-   "snapshots": [
-    {
-     "minuto": "89'",
-     "xg_home": 2.15,
-     "xg_away": 0.73,
-     "goles_home": 2,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T21:18:45.968718+00:00"
-    },
-    {
-     "minuto": "90'+1'",
-     "xg_home": 2.15,
-     "xg_away": 0.73,
-     "goles_home": 2,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T21:20:45.792410+00:00"
-    },
-    {
-     "minuto": "90'+3'",
-     "xg_home": 2.15,
-     "xg_away": 0.73,
-     "goles_home": 2,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T21:22:45.856744+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 2,
-    "goles_away": 0
-   }
-  },
-  {
-   "fixture_id": "401875016",
-   "fecha_utc": "2026-12-18T17:30Z",
-   "liga_slug": "ita.1",
-   "liga": "Serie A",
-   "liga_pais": "Italy",
-   "local": "Frosinone",
-   "visitante": "Lazio",
-   "home_id": "4057",
-   "away_id": "112",
-   "hora_utc": "17:30",
-   "favorito": "Lazio",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-17T01:54:54.965657+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 2,
-    "goles_away": 6
-   }
-  },
-  {
-   "fixture_id": "401874996",
-   "fecha_utc": "2026-12-18T19:45Z",
-   "liga_slug": "ita.1",
-   "liga": "Serie A",
-   "liga_pais": "Italy",
-   "local": "Lecce",
-   "visitante": "Internazionale",
-   "home_id": "113",
-   "away_id": "110",
-   "hora_utc": "19:45",
-   "favorito": "Internazionale",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-17T01:54:54.965663+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [
-    {
-     "minuto": "89'",
-     "xg_home": 1.94,
-     "xg_away": 1.48,
-     "goles_home": 1,
-     "goles_away": 5,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T21:34:45.821184+00:00"
-    },
-    {
-     "minuto": "90'+1'",
-     "xg_home": 2.05,
-     "xg_away": 1.48,
-     "goles_home": 1,
-     "goles_away": 5,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T21:36:45.708083+00:00"
-    },
-    {
-     "minuto": "90'+3'",
-     "xg_home": 2.08,
-     "xg_away": 1.48,
-     "goles_home": 1,
-     "goles_away": 5,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T21:38:45.727755+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 1,
-    "goles_away": 5
-   }
-  },
-  {
-   "fixture_id": "401875503",
-   "fecha_utc": "2026-12-18T19:00Z",
-   "liga_slug": "ned.1",
-   "liga": "Eredivisie",
-   "liga_pais": "Netherlands",
-   "local": "Telstar",
-   "visitante": "Willem II",
-   "home_id": "3735",
-   "away_id": "156",
-   "hora_utc": "19:00",
-   "favorito": "Telstar",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-17T01:54:54.965673+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [
-    {
-     "minuto": "89'",
-     "xg_home": 1.11,
-     "xg_away": 1.65,
-     "goles_home": 2,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T20:46:45.736732+00:00"
-    },
-    {
-     "minuto": "90'+1'",
-     "xg_home": 1.17,
-     "xg_away": 1.65,
-     "goles_home": 2,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T20:48:45.711952+00:00"
-    },
-    {
-     "minuto": "90'+3'",
-     "xg_home": 1.17,
-     "xg_away": 1.65,
-     "goles_home": 2,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-18T20:50:45.754754+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 2,
-    "goles_away": 0
-   }
-  },
-  {
-   "fixture_id": "401888363",
-   "fecha_utc": "2026-12-18T17:00Z",
-   "liga_slug": "tur.1",
-   "liga": "Superliga Turca",
-   "liga_pais": "Turkey",
-   "local": "Amed SFK",
-   "visitante": "Goztepe",
-   "home_id": "132335",
-   "away_id": "789",
-   "hora_utc": "17:00",
-   "favorito": "",
-   "favorito_es_local": null,
-   "seleccionado_en": "2026-12-17T01:54:54.965677+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
-  },
-  {
-   "fixture_id": "401888219",
-   "fecha_utc": "2026-12-18T17:00Z",
-   "liga_slug": "tur.1",
-   "liga": "Superliga Turca",
-   "liga_pais": "Turkey",
-   "local": "Kasimpasa",
-   "visitante": "Fenerbahce",
-   "home_id": "6870",
-   "away_id": "436",
-   "hora_utc": "17:00",
-   "favorito": "Fenerbahce",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-17T01:54:54.965681+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
-  },
-  {
-   "fixture_id": "401878914",
-   "fecha_utc": "2026-12-18T19:45Z",
-   "liga_slug": "bel.1",
-   "liga": "Jupiler Pro League",
-   "liga_pais": "Belgium",
-   "local": "Antwerp",
-   "visitante": "OH Leuven",
-   "home_id": "17544",
-   "away_id": "5579",
-   "hora_utc": "19:45",
-   "favorito": "OH Leuven",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-17T01:54:54.965685+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [
-    {
-     "minuto": "90'+1'",
-     "xg_home": 0.5,
-     "xg_away": 0.59,
-     "goles_home": 1,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-18T21:34:45.821458+00:00"
-    },
-    {
-     "minuto": "90'+3'",
-     "xg_home": 0.5,
-     "xg_away": 0.59,
-     "goles_home": 1,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-18T21:36:45.708403+00:00"
-    },
-    {
-     "minuto": "90'+5'",
-     "xg_home": 0.5,
-     "xg_away": 0.59,
-     "goles_home": 1,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-18T21:38:45.728010+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 1,
-    "goles_away": 0
-   }
-  },
   {
    "fixture_id": "401938809",
    "fecha_utc": "2026-12-19T02:00Z",
@@ -2815,6 +2542,96 @@
    "favorito": "Rangers",
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-19T04:58:48.555267+00:00",
+   "alertas_enviadas": [],
+   "snapshots": [],
+   "resultado_final": null
+  },
+  {
+   "fixture_id": "401879202",
+   "fecha_utc": "2026-12-21T20:00Z",
+   "liga_slug": "eng.1",
+   "liga": "Premier League",
+   "liga_pais": "England",
+   "local": "Chelsea",
+   "visitante": "Aston Villa",
+   "home_id": "363",
+   "away_id": "362",
+   "hora_utc": "20:00",
+   "favorito": "Chelsea",
+   "favorito_es_local": true,
+   "seleccionado_en": "2026-12-20T01:51:03.425324+00:00",
+   "alertas_enviadas": [],
+   "snapshots": [],
+   "resultado_final": null
+  },
+  {
+   "fixture_id": "401882765",
+   "fecha_utc": "2026-12-21T20:00Z",
+   "liga_slug": "esp.1",
+   "liga": "La Liga",
+   "liga_pais": "Spain",
+   "local": "Athletic Club",
+   "visitante": "Real Betis",
+   "home_id": "93",
+   "away_id": "244",
+   "hora_utc": "20:00",
+   "favorito": "Athletic Club",
+   "favorito_es_local": true,
+   "seleccionado_en": "2026-12-20T01:51:03.425342+00:00",
+   "alertas_enviadas": [],
+   "snapshots": [],
+   "resultado_final": null
+  },
+  {
+   "fixture_id": "401885360",
+   "fecha_utc": "2026-12-21T18:45Z",
+   "liga_slug": "por.1",
+   "liga": "Liga Portugal",
+   "liga_pais": "Portugal",
+   "local": "Rio Ave",
+   "visitante": "Benfica",
+   "home_id": "3822",
+   "away_id": "1929",
+   "hora_utc": "18:45",
+   "favorito": "Benfica",
+   "favorito_es_local": false,
+   "seleccionado_en": "2026-12-20T01:51:03.425347+00:00",
+   "alertas_enviadas": [],
+   "snapshots": [],
+   "resultado_final": null
+  },
+  {
+   "fixture_id": "401885362",
+   "fecha_utc": "2026-12-21T20:45Z",
+   "liga_slug": "por.1",
+   "liga": "Liga Portugal",
+   "liga_pais": "Portugal",
+   "local": "FC Famalicao",
+   "visitante": "FC Porto",
+   "home_id": "12698",
+   "away_id": "437",
+   "hora_utc": "20:45",
+   "favorito": "FC Porto",
+   "favorito_es_local": false,
+   "seleccionado_en": "2026-12-20T01:51:03.425351+00:00",
+   "alertas_enviadas": [],
+   "snapshots": [],
+   "resultado_final": null
+  },
+  {
+   "fixture_id": "401888220",
+   "fecha_utc": "2026-12-21T17:00Z",
+   "liga_slug": "tur.1",
+   "liga": "Superliga Turca",
+   "liga_pais": "Turkey",
+   "local": "Trabzonspor",
+   "visitante": "Kocaelispor",
+   "home_id": "997",
+   "away_id": "995",
+   "hora_utc": "17:00",
+   "favorito": "Trabzonspor",
+   "favorito_es_local": true,
+   "seleccionado_en": "2026-12-20T01:51:03.425355+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
    "resultado_final": null
