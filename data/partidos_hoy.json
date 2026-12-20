@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "generado": "2026-12-20T20:45:48.884129+00:00",
+ "generado": "2026-12-20T20:57:48.541407+00:00",
  "total": 68,
  "partidos": [
   {
@@ -2262,31 +2262,31 @@
    ],
    "snapshots": [
     {
-     "minuto": "41'",
-     "xg_home": 0.64,
-     "xg_away": 1.72,
-     "goles_home": 0,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:41:48.638766+00:00"
-    },
-    {
-     "minuto": "43'",
-     "xg_home": 0.75,
-     "xg_away": 1.72,
-     "goles_home": 0,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:43:48.525016+00:00"
-    },
-    {
-     "minuto": "45'",
+     "minuto": "45'+1'",
      "xg_home": 0.75,
      "xg_away": 2.59,
      "goles_home": 0,
      "goles_away": 1,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:45:48.881024+00:00"
+     "timestamp": "2026-12-20T20:53:48.539638+00:00"
+    },
+    {
+     "minuto": "45'+1'",
+     "xg_home": 0.75,
+     "xg_away": 2.59,
+     "goles_home": 0,
+     "goles_away": 1,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-20T20:55:48.555181+00:00"
+    },
+    {
+     "minuto": "45'+1'",
+     "xg_home": 0.75,
+     "xg_away": 2.59,
+     "goles_home": 0,
+     "goles_away": 1,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-20T20:57:48.539393+00:00"
     }
    ],
    "resultado_final": null
@@ -2740,31 +2740,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "45'+5'",
+     "minuto": "48'",
      "xg_home": 1.13,
      "xg_away": 1.55,
      "goles_home": 1,
      "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:41:48.639103+00:00"
+     "timestamp": "2026-12-20T20:53:48.539934+00:00"
     },
     {
-     "minuto": "45'+5'",
+     "minuto": "50'",
      "xg_home": 1.13,
-     "xg_away": 1.55,
+     "xg_away": 1.62,
      "goles_home": 1,
      "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:43:48.525306+00:00"
+     "timestamp": "2026-12-20T20:55:48.555470+00:00"
     },
     {
-     "minuto": "45'+5'",
+     "minuto": "52'",
      "xg_home": 1.13,
-     "xg_away": 1.55,
+     "xg_away": 1.62,
      "goles_home": 1,
      "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:45:48.881353+00:00"
+     "timestamp": "2026-12-20T20:57:48.539725+00:00"
     }
    ],
    "resultado_final": null
@@ -2964,41 +2964,44 @@
      "goles_home_envio": 1,
      "goles_away_envio": 0,
      "enviada_en": "2026-12-20T20:13:48.877546+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "fallo_sin_gol",
      "fuente_xg": "coordenadas"
     }
    ],
    "snapshots": [
     {
-     "minuto": "81'",
-     "xg_home": 3.28,
+     "minuto": "89'",
+     "xg_home": 3.34,
      "xg_away": 0.37,
      "goles_home": 1,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:41:48.639316+00:00"
+     "timestamp": "2026-12-20T20:49:48.536929+00:00"
     },
     {
-     "minuto": "83'",
-     "xg_home": 3.28,
+     "minuto": "90'+2'",
+     "xg_home": 3.34,
      "xg_away": 0.37,
      "goles_home": 1,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:43:48.525540+00:00"
+     "timestamp": "2026-12-20T20:51:48.582791+00:00"
     },
     {
-     "minuto": "85'",
-     "xg_home": 3.28,
+     "minuto": "90'+4'",
+     "xg_home": 3.34,
      "xg_away": 0.37,
      "goles_home": 1,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:45:48.881606+00:00"
+     "timestamp": "2026-12-20T20:53:48.540141+00:00"
     }
    ],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 0
+   }
   },
   {
    "fixture_id": "401885361",
@@ -3115,31 +3118,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "11'",
-     "xg_home": 1.04,
-     "xg_away": 0.04,
+     "minuto": "23'",
+     "xg_home": 1.24,
+     "xg_away": 0.74,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:41:48.639471+00:00"
+     "timestamp": "2026-12-20T20:53:48.540293+00:00"
     },
     {
-     "minuto": "13'",
-     "xg_home": 1.04,
-     "xg_away": 0.46,
+     "minuto": "25'",
+     "xg_home": 1.24,
+     "xg_away": 0.74,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:43:48.525667+00:00"
+     "timestamp": "2026-12-20T20:55:48.858097+00:00"
     },
     {
-     "minuto": "15'",
-     "xg_home": 1.04,
-     "xg_away": 0.31,
+     "minuto": "27'",
+     "xg_home": 1.24,
+     "xg_away": 0.74,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T20:45:48.881759+00:00"
+     "timestamp": "2026-12-20T20:57:48.539919+00:00"
     }
    ],
    "resultado_final": null
