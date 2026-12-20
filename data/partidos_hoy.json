@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "generado": "2026-12-20T21:21:48.545351+00:00",
+ "generado": "2026-12-20T21:33:48.543443+00:00",
  "total": 68,
  "partidos": [
   {
@@ -2217,8 +2217,8 @@
      "goles_home_envio": 0,
      "goles_away_envio": 1,
      "enviada_en": "2026-12-20T20:23:48.923677+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "acierto",
      "fuente_xg": "coordenadas"
     },
     {
@@ -2236,8 +2236,8 @@
      "goles_home_envio": 0,
      "goles_away_envio": 1,
      "enviada_en": "2026-12-20T20:31:49.020004+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "acierto",
      "fuente_xg": "coordenadas"
     },
     {
@@ -2255,38 +2255,38 @@
      "goles_home_envio": 0,
      "goles_away_envio": 1,
      "enviada_en": "2026-12-20T20:45:48.880815+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "acierto",
      "fuente_xg": "coordenadas"
     }
    ],
    "snapshots": [
     {
-     "minuto": "59'",
-     "xg_home": 0.84,
-     "xg_away": 2.71,
+     "minuto": "71'",
+     "xg_home": 1.13,
+     "xg_away": 3.08,
      "goles_home": 0,
-     "goles_away": 1,
+     "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:17:48.543968+00:00"
+     "timestamp": "2026-12-20T21:29:48.572673+00:00"
     },
     {
-     "minuto": "61'",
-     "xg_home": 0.84,
-     "xg_away": 2.71,
+     "minuto": "73'",
+     "xg_home": 1.13,
+     "xg_away": 3.08,
      "goles_home": 0,
-     "goles_away": 1,
+     "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:19:48.534253+00:00"
+     "timestamp": "2026-12-20T21:31:48.560057+00:00"
     },
     {
-     "minuto": "63'",
-     "xg_home": 0.84,
-     "xg_away": 2.83,
+     "minuto": "75'",
+     "xg_home": 1.13,
+     "xg_away": 3.08,
      "goles_home": 0,
-     "goles_away": 1,
+     "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:21:48.543092+00:00"
+     "timestamp": "2026-12-20T21:33:48.541046+00:00"
     }
    ],
    "resultado_final": null
@@ -2740,31 +2740,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "72'",
+     "minuto": "84'",
      "xg_home": 1.42,
-     "xg_away": 1.75,
+     "xg_away": 2.22,
      "goles_home": 2,
      "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:17:48.544289+00:00"
+     "timestamp": "2026-12-20T21:29:48.573051+00:00"
     },
     {
-     "minuto": "74'",
-     "xg_home": 1.42,
-     "xg_away": 1.91,
+     "minuto": "86'",
+     "xg_home": 1.57,
+     "xg_away": 2.17,
      "goles_home": 2,
      "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:19:48.534565+00:00"
+     "timestamp": "2026-12-20T21:31:48.560471+00:00"
     },
     {
-     "minuto": "76'",
-     "xg_home": 1.42,
-     "xg_away": 2.01,
+     "minuto": "88'",
+     "xg_home": 1.62,
+     "xg_away": 2.31,
      "goles_home": 2,
      "goles_away": 2,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:21:48.543410+00:00"
+     "timestamp": "2026-12-20T21:33:48.541458+00:00"
     }
    ],
    "resultado_final": null
@@ -3124,7 +3124,7 @@
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:17:48.544477+00:00"
+     "timestamp": "2026-12-20T21:29:48.573268+00:00"
     },
     {
      "minuto": "45'+2'",
@@ -3133,16 +3133,16 @@
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:19:48.534746+00:00"
+     "timestamp": "2026-12-20T21:31:48.560671+00:00"
     },
     {
-     "minuto": "45'+2'",
+     "minuto": "47'",
      "xg_home": 1.32,
      "xg_away": 0.81,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-20T21:21:48.543598+00:00"
+     "timestamp": "2026-12-20T21:33:48.541676+00:00"
     }
    ],
    "resultado_final": null
