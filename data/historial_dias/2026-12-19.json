@@ -508,5 +508,169 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401879200",
+  "fecha": "2026-12-19",
+  "liga": "Premier League",
+  "local": "Liverpool",
+  "visitante": "Tottenham Hotspur",
+  "goles_local": 2,
+  "goles_visitante": 1,
+  "xg_final_home": 2.4,
+  "xg_final_away": 1.75,
+  "favorito": "Liverpool",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401882760",
+  "fecha": "2026-12-19",
+  "liga": "La Liga",
+  "local": "Osasuna",
+  "visitante": "Villarreal",
+  "goles_local": 1,
+  "goles_visitante": 3,
+  "xg_final_home": 2.83,
+  "xg_final_away": 1.34,
+  "favorito": "Villarreal",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401884699",
+  "fecha": "2026-12-19",
+  "liga": "Bundesliga",
+  "local": "RB Leipzig",
+  "visitante": "Borussia Dortmund",
+  "goles_local": 2,
+  "goles_visitante": 0,
+  "xg_final_home": 4.59,
+  "xg_final_away": 1.18,
+  "favorito": "RB Leipzig",
+  "favorito_es_local": true,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "41'",
+    "xg_home": 1.79,
+    "xg_away": 0.59,
+    "xg_diff_envio": 1.2,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 2,
+     "away": 0
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-19T18:11:31.361371+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "53'",
+    "xg_home": 2.12,
+    "xg_away": 0.59,
+    "xg_diff_envio": 1.53,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 2,
+     "away": 0
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-19T18:43:31.319925+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 2
+ },
+ {
+  "fixture_id": "401875044",
+  "fecha": "2026-12-19",
+  "liga": "Serie A",
+  "local": "AC Milan",
+  "visitante": "Como",
+  "goles_local": 1,
+  "goles_visitante": 1,
+  "xg_final_home": 2.69,
+  "xg_final_away": 1.67,
+  "favorito": "Como",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401875508",
+  "fecha": "2026-12-19",
+  "liga": "Eredivisie",
+  "local": "Fortuna Sittard",
+  "visitante": "Sparta Rotterdam",
+  "goles_local": 1,
+  "goles_visitante": 2,
+  "xg_final_home": 2.27,
+  "xg_final_away": 2.38,
+  "favorito": "Sparta Rotterdam",
+  "favorito_es_local": false,
+  "alertas_enviadas": [
+   {
+    "tipo": "dominancia_xg",
+    "emoji": "🟠",
+    "minuto": "24'",
+    "xg_home": 0.12,
+    "xg_away": 1.38,
+    "xg_diff_envio": 1.26,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 1
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-19T18:11:31.678764+00:00",
+    "resuelta": true,
+    "resultado": "fallo_rival",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 1
+ },
+ {
+  "fixture_id": "401885366",
+  "fecha": "2026-12-19",
+  "liga": "Liga Portugal",
+  "local": "Alverca",
+  "visitante": "Gil Vicente",
+  "goles_local": 0,
+  "goles_visitante": 1,
+  "xg_final_home": 1.24,
+  "xg_final_away": 0.92,
+  "favorito": "Alverca",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878913",
+  "fecha": "2026-12-19",
+  "liga": "Jupiler Pro League",
+  "local": "Cercle Brugge KSV",
+  "visitante": "Zulte-Waregem",
+  "goles_local": 3,
+  "goles_visitante": 3,
+  "xg_final_home": 0.82,
+  "xg_final_away": 1.42,
+  "favorito": "Zulte-Waregem",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]
