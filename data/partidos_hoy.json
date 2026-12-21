@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-21",
- "generado": "2026-12-21T07:51:10.109225+00:00",
- "total": 41,
+ "generado": "2026-12-21T18:01:10.660078+00:00",
+ "total": 38,
  "partidos": [
   {
    "fixture_id": "401878739",
@@ -864,27 +864,6 @@
    }
   },
   {
-   "fixture_id": "401874836",
-   "fecha_utc": "2026-12-20T11:30Z",
-   "liga_slug": "ita.1",
-   "liga": "Serie A",
-   "liga_pais": "Italy",
-   "local": "Fiorentina",
-   "visitante": "Bologna",
-   "home_id": "109",
-   "away_id": "107",
-   "hora_utc": "11:30",
-   "favorito": "Fiorentina",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-19T04:58:48.555186+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 1,
-    "goles_away": 3
-   }
-  },
-  {
    "fixture_id": "401874785",
    "fecha_utc": "2026-12-20T14:00Z",
    "liga_slug": "ita.1",
@@ -1118,24 +1097,6 @@
     "goles_home": 2,
     "goles_away": 2
    }
-  },
-  {
-   "fixture_id": "401875506",
-   "fecha_utc": "2026-12-20T11:15Z",
-   "liga_slug": "ned.1",
-   "liga": "Eredivisie",
-   "liga_pais": "Netherlands",
-   "local": "NEC Nijmegen",
-   "visitante": "ADO Den Haag",
-   "home_id": "147",
-   "away_id": "2726",
-   "hora_utc": "11:15",
-   "favorito": "NEC Nijmegen",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-19T04:58:48.555208+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
   },
   {
    "fixture_id": "401875509",
@@ -1499,24 +1460,6 @@
     "goles_home": 1,
     "goles_away": 1
    }
-  },
-  {
-   "fixture_id": "401888362",
-   "fecha_utc": "2026-12-20T10:30Z",
-   "liga_slug": "tur.1",
-   "liga": "Superliga Turca",
-   "liga_pais": "Turkey",
-   "local": "Genclerbirligi",
-   "visitante": "Çorum FK",
-   "home_id": "996",
-   "away_id": "132334",
-   "hora_utc": "10:30",
-   "favorito": "Çorum FK",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-19T04:58:48.555239+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
   },
   {
    "fixture_id": "401888214",
@@ -1969,7 +1912,35 @@
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-20T01:51:03.425355+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "45'+1'",
+     "xg_home": 0.27,
+     "xg_away": 0.23,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-21T17:57:10.820161+00:00"
+    },
+    {
+     "minuto": "45'+1'",
+     "xg_home": 0.27,
+     "xg_away": 0.23,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-21T17:59:10.623351+00:00"
+    },
+    {
+     "minuto": "45'+1'",
+     "xg_home": 0.27,
+     "xg_away": 0.23,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-21T18:01:10.659392+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
