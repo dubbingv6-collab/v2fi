@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "generado": "2026-12-21T19:13:10.612684+00:00",
+ "generado": "2026-12-21T19:19:11.046475+00:00",
  "total": 38,
  "partidos": [
   {
@@ -1875,34 +1875,54 @@
    "favorito": "Benfica",
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-20T01:51:03.425347+00:00",
-   "alertas_enviadas": [],
+   "alertas_enviadas": [
+    {
+     "tipo": "ampliacion",
+     "emoji": "🔵",
+     "minuto": "32'",
+     "xg_home": 0.27,
+     "xg_away": 3.0,
+     "xg_diff_envio": 2.73,
+     "equipo_dominante": "away",
+     "grandes_ocasiones": {
+      "home": 0,
+      "away": 3
+     },
+     "goles_home_envio": 1,
+     "goles_away_envio": 2,
+     "enviada_en": "2026-12-21T19:19:11.045440+00:00",
+     "resuelta": false,
+     "resultado": null,
+     "fuente_xg": "coordenadas"
+    }
+   ],
    "snapshots": [
     {
-     "minuto": "22'",
-     "xg_home": 0.3,
-     "xg_away": 2.72,
-     "goles_home": 1,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-21T19:09:10.681797+00:00"
-    },
-    {
-     "minuto": "24'",
-     "xg_home": 0.23,
-     "xg_away": 2.85,
-     "goles_home": 1,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-21T19:11:10.615550+00:00"
-    },
-    {
-     "minuto": "26'",
-     "xg_home": 0.25,
+     "minuto": "28'",
+     "xg_home": 0.27,
      "xg_away": 2.86,
      "goles_home": 1,
      "goles_away": 1,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-21T19:13:10.611859+00:00"
+     "timestamp": "2026-12-21T19:15:10.662512+00:00"
+    },
+    {
+     "minuto": "30'",
+     "xg_home": 0.27,
+     "xg_away": 2.86,
+     "goles_home": 1,
+     "goles_away": 1,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-21T19:17:10.558066+00:00"
+    },
+    {
+     "minuto": "32'",
+     "xg_home": 0.27,
+     "xg_away": 3.0,
+     "goles_home": 1,
+     "goles_away": 2,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-21T19:19:11.045647+00:00"
     }
    ],
    "resultado_final": null
