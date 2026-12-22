@@ -656,5 +656,158 @@
   "favorito_es_local": false,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401882763",
+  "fecha": "2026-12-20",
+  "liga": "La Liga",
+  "local": "Deportivo",
+  "visitante": "Real Madrid",
+  "goles_local": 0,
+  "goles_visitante": 3,
+  "xg_final_home": 1.4,
+  "xg_final_away": 3.24,
+  "favorito": "Real Madrid",
+  "favorito_es_local": false,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "24'",
+    "xg_home": 0.45,
+    "xg_away": 1.19,
+    "xg_diff_envio": 0.74,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 1
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-20T20:23:48.923677+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "32'",
+    "xg_home": 0.45,
+    "xg_away": 1.72,
+    "xg_diff_envio": 1.27,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 2
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-20T20:31:49.020004+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "45'",
+    "xg_home": 0.75,
+    "xg_away": 2.59,
+    "xg_diff_envio": 1.84,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 3
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-20T20:45:48.880815+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 3
+ },
+ {
+  "fixture_id": "401884693",
+  "fecha": "2026-12-20",
+  "liga": "Bundesliga",
+  "local": "Schalke 04",
+  "visitante": "Borussia Mönchengladbach",
+  "goles_local": 2,
+  "goles_visitante": 1,
+  "xg_final_home": 1.44,
+  "xg_final_away": 1.92,
+  "favorito": "Schalke 04",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401874777",
+  "fecha": "2026-12-20",
+  "liga": "Serie A",
+  "local": "Atalanta",
+  "visitante": "Napoli",
+  "goles_local": 2,
+  "goles_visitante": 2,
+  "xg_final_home": 1.64,
+  "xg_final_away": 2.31,
+  "favorito": "Atalanta",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401875505",
+  "fecha": "2026-12-20",
+  "liga": "Eredivisie",
+  "local": "PSV Eindhoven",
+  "visitante": "PEC Zwolle",
+  "goles_local": 1,
+  "goles_visitante": 0,
+  "xg_final_home": 3.34,
+  "xg_final_away": 0.37,
+  "favorito": "PSV Eindhoven",
+  "favorito_es_local": true,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "54'",
+    "xg_home": 2.69,
+    "xg_away": 0.3,
+    "xg_diff_envio": 2.39,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 2,
+     "away": 1
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-20T20:13:48.877546+00:00",
+    "resuelta": true,
+    "resultado": "fallo_sin_gol",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 1
+ },
+ {
+  "fixture_id": "401885359",
+  "fecha": "2026-12-20",
+  "liga": "Liga Portugal",
+  "local": "Santa Clara",
+  "visitante": "Vitória de Guimaraes",
+  "goles_local": 1,
+  "goles_visitante": 1,
+  "xg_final_home": 3.42,
+  "xg_final_away": 2.4,
+  "favorito": "Santa Clara",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]
