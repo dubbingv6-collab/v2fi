@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-22",
- "generado": "2026-12-22T14:56:16.307309+00:00",
+ "generado": "2026-12-22T20:58:39.369097+00:00",
  "total": 7,
  "partidos": [
   {
@@ -399,7 +399,10 @@
    "seleccionado_en": "2026-12-21T01:32:27.158811+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 3,
+    "goles_away": 2
+   }
   },
   {
    "fixture_id": "401885358",
@@ -416,7 +419,35 @@
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-21T01:32:27.158831+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "4'",
+     "xg_home": 0.0,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-22T20:54:39.363079+00:00"
+    },
+    {
+     "minuto": "6'",
+     "xg_home": 0.0,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-22T20:56:39.314240+00:00"
+    },
+    {
+     "minuto": "8'",
+     "xg_home": 0.0,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-22T20:58:39.368764+00:00"
+    }
+   ],
    "resultado_final": null
   }
  ]
