@@ -86,5 +86,127 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401879202",
+  "fecha": "2026-12-21",
+  "liga": "Premier League",
+  "local": "Chelsea",
+  "visitante": "Aston Villa",
+  "goles_local": 0,
+  "goles_visitante": 2,
+  "xg_final_home": 2.12,
+  "xg_final_away": 1.22,
+  "favorito": "Chelsea",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401882765",
+  "fecha": "2026-12-21",
+  "liga": "La Liga",
+  "local": "Athletic Club",
+  "visitante": "Real Betis",
+  "goles_local": 2,
+  "goles_visitante": 1,
+  "xg_final_home": 1.98,
+  "xg_final_away": 1.33,
+  "favorito": "Athletic Club",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401885362",
+  "fecha": "2026-12-21",
+  "liga": "Liga Portugal",
+  "local": "FC Famalicao",
+  "visitante": "FC Porto",
+  "goles_local": 3,
+  "goles_visitante": 4,
+  "xg_final_home": 0.88,
+  "xg_final_away": 4.11,
+  "favorito": "FC Porto",
+  "favorito_es_local": false,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "20'",
+    "xg_home": 0.0,
+    "xg_away": 1.14,
+    "xg_diff_envio": 1.14,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 1
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-21T21:09:11.134888+00:00",
+    "resuelta": true,
+    "resultado": "fallo_rival",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "36'",
+    "xg_home": 0.03,
+    "xg_away": 1.39,
+    "xg_diff_envio": 1.36,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 1
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 2,
+    "enviada_en": "2026-12-21T21:25:11.110679+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "45'+3'",
+    "xg_home": 0.03,
+    "xg_away": 2.49,
+    "xg_diff_envio": 2.46,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 2
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 3,
+    "enviada_en": "2026-12-21T21:37:11.687334+00:00",
+    "resuelta": true,
+    "resultado": "fallo_rival",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "52'",
+    "xg_home": 0.17,
+    "xg_away": 3.43,
+    "xg_diff_envio": 3.26,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 3
+    },
+    "goles_home_envio": 2,
+    "goles_away_envio": 3,
+    "enviada_en": "2026-12-21T22:01:11.438628+00:00",
+    "resuelta": true,
+    "resultado": "fallo_rival",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 4
  }
 ]
