@@ -1,0 +1,90 @@
+[
+ {
+  "fixture_id": "401885360",
+  "fecha": "2026-12-21",
+  "liga": "Liga Portugal",
+  "local": "Rio Ave",
+  "visitante": "Benfica",
+  "goles_local": 2,
+  "goles_visitante": 5,
+  "xg_final_home": 0.43,
+  "xg_final_away": 5.97,
+  "favorito": "Benfica",
+  "favorito_es_local": false,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "32'",
+    "xg_home": 0.27,
+    "xg_away": 3.0,
+    "xg_diff_envio": 2.73,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 3
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 2,
+    "enviada_en": "2026-12-21T19:19:11.045440+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "38'",
+    "xg_home": 0.27,
+    "xg_away": 3.86,
+    "xg_diff_envio": 3.59,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 4
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 2,
+    "enviada_en": "2026-12-21T19:25:11.051354+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "54'",
+    "xg_home": 0.39,
+    "xg_away": 3.94,
+    "xg_diff_envio": 3.55,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 4
+    },
+    "goles_home_envio": 1,
+    "goles_away_envio": 2,
+    "enviada_en": "2026-12-21T19:59:11.047916+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 3
+ },
+ {
+  "fixture_id": "401888220",
+  "fecha": "2026-12-21",
+  "liga": "Superliga Turca",
+  "local": "Trabzonspor",
+  "visitante": "Kocaelispor",
+  "goles_local": 0,
+  "goles_visitante": 1,
+  "xg_final_home": 0.57,
+  "xg_final_away": 0.52,
+  "favorito": "Trabzonspor",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ }
+]

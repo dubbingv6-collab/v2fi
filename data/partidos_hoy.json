@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-22",
- "generado": "2026-12-22T22:54:39.324759+00:00",
- "total": 7,
+ "fecha": "2026-12-23",
+ "generado": "2026-12-23T01:17:25.070609+00:00",
+ "total": 5,
  "partidos": [
   {
    "fixture_id": "401879202",
@@ -99,113 +99,6 @@
    "resultado_final": {
     "goles_home": 2,
     "goles_away": 1
-   }
-  },
-  {
-   "fixture_id": "401885360",
-   "fecha_utc": "2026-12-21T18:45Z",
-   "liga_slug": "por.1",
-   "liga": "Liga Portugal",
-   "liga_pais": "Portugal",
-   "local": "Rio Ave",
-   "visitante": "Benfica",
-   "home_id": "3822",
-   "away_id": "1929",
-   "hora_utc": "18:45",
-   "favorito": "Benfica",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-20T01:51:03.425347+00:00",
-   "alertas_enviadas": [
-    {
-     "tipo": "ampliacion",
-     "emoji": "🔵",
-     "minuto": "32'",
-     "xg_home": 0.27,
-     "xg_away": 3.0,
-     "xg_diff_envio": 2.73,
-     "equipo_dominante": "away",
-     "grandes_ocasiones": {
-      "home": 0,
-      "away": 3
-     },
-     "goles_home_envio": 1,
-     "goles_away_envio": 2,
-     "enviada_en": "2026-12-21T19:19:11.045440+00:00",
-     "resuelta": true,
-     "resultado": "acierto",
-     "fuente_xg": "coordenadas"
-    },
-    {
-     "tipo": "ampliacion",
-     "emoji": "🔵",
-     "minuto": "38'",
-     "xg_home": 0.27,
-     "xg_away": 3.86,
-     "xg_diff_envio": 3.59,
-     "equipo_dominante": "away",
-     "grandes_ocasiones": {
-      "home": 0,
-      "away": 4
-     },
-     "goles_home_envio": 1,
-     "goles_away_envio": 2,
-     "enviada_en": "2026-12-21T19:25:11.051354+00:00",
-     "resuelta": true,
-     "resultado": "acierto",
-     "fuente_xg": "coordenadas"
-    },
-    {
-     "tipo": "ampliacion",
-     "emoji": "🔵",
-     "minuto": "54'",
-     "xg_home": 0.39,
-     "xg_away": 3.94,
-     "xg_diff_envio": 3.55,
-     "equipo_dominante": "away",
-     "grandes_ocasiones": {
-      "home": 0,
-      "away": 4
-     },
-     "goles_home_envio": 1,
-     "goles_away_envio": 2,
-     "enviada_en": "2026-12-21T19:59:11.047916+00:00",
-     "resuelta": true,
-     "resultado": "acierto",
-     "fuente_xg": "coordenadas"
-    }
-   ],
-   "snapshots": [
-    {
-     "minuto": "88'",
-     "xg_home": 0.43,
-     "xg_away": 5.81,
-     "goles_home": 2,
-     "goles_away": 5,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-21T20:33:10.696992+00:00"
-    },
-    {
-     "minuto": "90'",
-     "xg_home": 0.43,
-     "xg_away": 5.81,
-     "goles_home": 2,
-     "goles_away": 5,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-21T20:35:10.629938+00:00"
-    },
-    {
-     "minuto": "90'+2'",
-     "xg_home": 0.43,
-     "xg_away": 5.97,
-     "goles_home": 2,
-     "goles_away": 5,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-21T20:37:10.644903+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 2,
-    "goles_away": 5
    }
   },
   {
@@ -332,55 +225,6 @@
    "resultado_final": {
     "goles_home": 3,
     "goles_away": 4
-   }
-  },
-  {
-   "fixture_id": "401888220",
-   "fecha_utc": "2026-12-21T17:00Z",
-   "liga_slug": "tur.1",
-   "liga": "Superliga Turca",
-   "liga_pais": "Turkey",
-   "local": "Trabzonspor",
-   "visitante": "Kocaelispor",
-   "home_id": "997",
-   "away_id": "995",
-   "hora_utc": "17:00",
-   "favorito": "Trabzonspor",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-20T01:51:03.425355+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [
-    {
-     "minuto": "90'+2'",
-     "xg_home": 0.54,
-     "xg_away": 0.29,
-     "goles_home": 0,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-21T18:49:10.603615+00:00"
-    },
-    {
-     "minuto": "90'+4'",
-     "xg_home": 0.54,
-     "xg_away": 0.29,
-     "goles_home": 0,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-21T18:51:10.727142+00:00"
-    },
-    {
-     "minuto": "90'+6'",
-     "xg_home": 0.57,
-     "xg_away": 0.52,
-     "goles_home": 0,
-     "goles_away": 1,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-21T18:53:10.612135+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 0,
-    "goles_away": 1
    }
   },
   {
