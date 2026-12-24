@@ -13,5 +13,20 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401885358",
+  "fecha": "2026-12-22",
+  "liga": "Liga Portugal",
+  "local": "Sporting CP",
+  "visitante": "Estoril",
+  "goles_local": 3,
+  "goles_visitante": 1,
+  "xg_final_home": 2.4,
+  "xg_final_away": 1.37,
+  "favorito": "Sporting CP",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]

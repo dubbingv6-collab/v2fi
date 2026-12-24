@@ -1,56 +1,6 @@
 {
  "fecha": "2026-12-24",
- "generado": "2026-12-24T01:51:25.503042+00:00",
- "total": 1,
- "partidos": [
-  {
-   "fixture_id": "401885358",
-   "fecha_utc": "2026-12-22T20:45Z",
-   "liga_slug": "por.1",
-   "liga": "Liga Portugal",
-   "liga_pais": "Portugal",
-   "local": "Sporting CP",
-   "visitante": "Estoril",
-   "home_id": "2250",
-   "away_id": "12216",
-   "hora_utc": "20:45",
-   "favorito": "Sporting CP",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-21T01:32:27.158831+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [
-    {
-     "minuto": "90'+2'",
-     "xg_home": 2.29,
-     "xg_away": 1.37,
-     "goles_home": 3,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-22T22:48:39.318256+00:00"
-    },
-    {
-     "minuto": "90'+4'",
-     "xg_home": 2.4,
-     "xg_away": 1.37,
-     "goles_home": 3,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-22T22:50:39.252921+00:00"
-    },
-    {
-     "minuto": "90'+6'",
-     "xg_home": 2.4,
-     "xg_away": 1.37,
-     "goles_home": 3,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-22T22:52:39.258223+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 3,
-    "goles_away": 1
-   }
-  }
- ]
+ "generado": "2026-12-24T08:44:20.883076+00:00",
+ "total": 0,
+ "partidos": []
 }
