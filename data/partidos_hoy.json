@@ -1,29 +1,8 @@
 {
- "fecha": "2026-12-23",
- "generado": "2026-12-23T21:16:28.355461+00:00",
- "total": 2,
+ "fecha": "2026-12-24",
+ "generado": "2026-12-24T01:51:25.503042+00:00",
+ "total": 1,
  "partidos": [
-  {
-   "fixture_id": "401885363",
-   "fecha_utc": "2026-12-22T18:45Z",
-   "liga_slug": "por.1",
-   "liga": "Liga Portugal",
-   "liga_pais": "Portugal",
-   "local": "Braga",
-   "visitante": "Académico de Viseu",
-   "home_id": "2994",
-   "away_id": "21607",
-   "hora_utc": "18:45",
-   "favorito": "Braga",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-21T01:32:27.158811+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 3,
-    "goles_away": 2
-   }
-  },
   {
    "fixture_id": "401885358",
    "fecha_utc": "2026-12-22T20:45Z",
