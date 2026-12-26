@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T18:03:07.493108+00:00",
+ "generado": "2026-12-26T18:07:07.799436+00:00",
  "total": 26,
  "partidos": [
   {
@@ -350,27 +350,28 @@
      "resuelta": false,
      "resultado": null,
      "fuente_xg": "coordenadas"
+    },
+    {
+     "tipo": "dominancia_xg",
+     "emoji": "🟠",
+     "minuto": "37'",
+     "xg_home": 0.33,
+     "xg_away": 1.53,
+     "xg_diff_envio": 1.2,
+     "equipo_dominante": "away",
+     "grandes_ocasiones": {
+      "home": 0,
+      "away": 1
+     },
+     "goles_home_envio": 0,
+     "goles_away_envio": 0,
+     "enviada_en": "2026-12-26T18:07:07.796442+00:00",
+     "resuelta": false,
+     "resultado": null,
+     "fuente_xg": "coordenadas"
     }
    ],
    "snapshots": [
-    {
-     "minuto": "29'",
-     "xg_home": 0.33,
-     "xg_away": 1.22,
-     "goles_home": 0,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-26T17:59:07.505171+00:00"
-    },
-    {
-     "minuto": "31'",
-     "xg_home": 0.33,
-     "xg_away": 1.43,
-     "goles_home": 0,
-     "goles_away": 0,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-26T18:01:07.445040+00:00"
-    },
     {
      "minuto": "33'",
      "xg_home": 0.33,
@@ -379,6 +380,24 @@
      "goles_away": 0,
      "fuente_xg": "coordenadas",
      "timestamp": "2026-12-26T18:03:07.490721+00:00"
+    },
+    {
+     "minuto": "35'",
+     "xg_home": 0.33,
+     "xg_away": 1.53,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-26T18:05:07.552251+00:00"
+    },
+    {
+     "minuto": "37'",
+     "xg_home": 0.33,
+     "xg_away": 1.53,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-26T18:07:07.796614+00:00"
     }
    ],
    "resultado_final": null
@@ -488,24 +507,6 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "41'",
-     "xg_home": 0.36,
-     "xg_away": 0.06,
-     "goles_home": 0,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T17:59:07.505410+00:00"
-    },
-    {
-     "minuto": "44'",
-     "xg_home": 0.36,
-     "xg_away": 0.06,
-     "goles_home": 0,
-     "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:01:07.445282+00:00"
-    },
-    {
      "minuto": "45'+1'",
      "xg_home": 0.33,
      "xg_away": 0.06,
@@ -513,6 +514,24 @@
      "goles_away": 0,
      "fuente_xg": "estimado",
      "timestamp": "2026-12-26T18:03:07.491015+00:00"
+    },
+    {
+     "minuto": "45'+2'",
+     "xg_home": 0.33,
+     "xg_away": 0.06,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-26T18:05:07.552495+00:00"
+    },
+    {
+     "minuto": "45'+2'",
+     "xg_home": 0.33,
+     "xg_away": 0.06,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-26T18:07:07.796844+00:00"
     }
    ],
    "resultado_final": null
@@ -766,24 +785,6 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "13'",
-     "xg_home": 0.1,
-     "xg_away": 0.18,
-     "goles_home": 0,
-     "goles_away": 1,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T17:59:07.505553+00:00"
-    },
-    {
-     "minuto": "15'",
-     "xg_home": 0.1,
-     "xg_away": 0.2,
-     "goles_home": 0,
-     "goles_away": 1,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:01:07.445408+00:00"
-    },
-    {
      "minuto": "17'",
      "xg_home": 0.1,
      "xg_away": 0.21,
@@ -791,6 +792,24 @@
      "goles_away": 1,
      "fuente_xg": "estimado",
      "timestamp": "2026-12-26T18:03:07.491156+00:00"
+    },
+    {
+     "minuto": "19'",
+     "xg_home": 0.1,
+     "xg_away": 0.21,
+     "goles_home": 0,
+     "goles_away": 1,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-26T18:05:07.552623+00:00"
+    },
+    {
+     "minuto": "21'",
+     "xg_home": 0.1,
+     "xg_away": 0.21,
+     "goles_home": 0,
+     "goles_away": 1,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-26T18:07:07.797006+00:00"
     }
    ],
    "resultado_final": null
