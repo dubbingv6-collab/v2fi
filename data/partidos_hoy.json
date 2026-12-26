@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T19:49:07.548295+00:00",
+ "generado": "2026-12-26T20:01:07.513147+00:00",
  "total": 26,
  "partidos": [
   {
@@ -597,22 +597,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "2'",
+     "minuto": "12'",
      "xg_home": 0.0,
-     "xg_away": 0.0,
+     "xg_away": 0.1,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T19:47:07.482183+00:00"
+     "timestamp": "2026-12-26T19:57:07.478503+00:00"
     },
     {
-     "minuto": "4'",
+     "minuto": "14'",
      "xg_home": 0.0,
-     "xg_away": 0.0,
+     "xg_away": 0.1,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T19:49:07.547412+00:00"
+     "timestamp": "2026-12-26T19:59:07.489017+00:00"
+    },
+    {
+     "minuto": "16'",
+     "xg_home": 0.0,
+     "xg_away": 0.2,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-26T20:01:07.511434+00:00"
     }
    ],
    "resultado_final": null
@@ -634,22 +643,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "1'",
+     "minuto": "11'",
      "xg_home": 0.0,
-     "xg_away": 0.0,
+     "xg_away": 0.02,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T19:47:07.482416+00:00"
+     "timestamp": "2026-12-26T19:57:07.478733+00:00"
     },
     {
-     "minuto": "3'",
+     "minuto": "13'",
      "xg_home": 0.0,
-     "xg_away": 0.0,
+     "xg_away": 0.02,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T19:49:07.547646+00:00"
+     "timestamp": "2026-12-26T19:59:07.489258+00:00"
+    },
+    {
+     "minuto": "15'",
+     "xg_home": 0.03,
+     "xg_away": 0.02,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-26T20:01:07.511681+00:00"
     }
    ],
    "resultado_final": null
