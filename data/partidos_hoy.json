@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T18:13:07.857965+00:00",
+ "generado": "2026-12-26T18:25:07.682139+00:00",
  "total": 26,
  "partidos": [
   {
@@ -347,8 +347,8 @@
      "goles_home_envio": 0,
      "goles_away_envio": 0,
      "enviada_en": "2026-12-26T17:51:07.979608+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "acierto",
      "fuente_xg": "coordenadas"
     },
     {
@@ -366,8 +366,8 @@
      "goles_home_envio": 0,
      "goles_away_envio": 0,
      "enviada_en": "2026-12-26T18:07:07.796442+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "acierto",
      "fuente_xg": "coordenadas"
     },
     {
@@ -385,38 +385,38 @@
      "goles_home_envio": 0,
      "goles_away_envio": 0,
      "enviada_en": "2026-12-26T18:13:07.854913+00:00",
-     "resuelta": false,
-     "resultado": null,
+     "resuelta": true,
+     "resultado": "acierto",
      "fuente_xg": "coordenadas"
     }
    ],
    "snapshots": [
     {
-     "minuto": "39'",
+     "minuto": "45'+3'",
      "xg_home": 0.35,
-     "xg_away": 1.53,
+     "xg_away": 2.49,
      "goles_home": 0,
-     "goles_away": 0,
+     "goles_away": 1,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-26T18:09:07.547213+00:00"
+     "timestamp": "2026-12-26T18:21:07.479161+00:00"
     },
     {
-     "minuto": "41'",
+     "minuto": "45'+3'",
      "xg_home": 0.35,
-     "xg_away": 2.03,
+     "xg_away": 2.49,
      "goles_home": 0,
-     "goles_away": 0,
+     "goles_away": 1,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-26T18:11:07.504588+00:00"
+     "timestamp": "2026-12-26T18:23:07.509594+00:00"
     },
     {
-     "minuto": "43'",
+     "minuto": "45'+3'",
      "xg_home": 0.35,
-     "xg_away": 2.08,
+     "xg_away": 2.49,
      "goles_home": 0,
-     "goles_away": 0,
+     "goles_away": 1,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-26T18:13:07.855085+00:00"
+     "timestamp": "2026-12-26T18:25:07.679690+00:00"
     }
    ],
    "resultado_final": null
@@ -532,25 +532,25 @@
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:09:07.547462+00:00"
+     "timestamp": "2026-12-26T18:21:07.479406+00:00"
     },
     {
-     "minuto": "45'+2'",
+     "minuto": "47'",
      "xg_home": 0.33,
      "xg_away": 0.06,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:11:07.504850+00:00"
+     "timestamp": "2026-12-26T18:23:07.509861+00:00"
     },
     {
-     "minuto": "45'+2'",
+     "minuto": "49'",
      "xg_home": 0.33,
-     "xg_away": 0.06,
+     "xg_away": 0.09,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:13:07.855291+00:00"
+     "timestamp": "2026-12-26T18:25:07.679964+00:00"
     }
    ],
    "resultado_final": null
@@ -804,31 +804,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "23'",
+     "minuto": "35'",
      "xg_home": 0.1,
-     "xg_away": 0.21,
+     "xg_away": 0.62,
      "goles_home": 0,
-     "goles_away": 1,
+     "goles_away": 2,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:09:07.547591+00:00"
+     "timestamp": "2026-12-26T18:21:07.479535+00:00"
     },
     {
-     "minuto": "25'",
+     "minuto": "37'",
      "xg_home": 0.1,
-     "xg_away": 0.33,
+     "xg_away": 0.62,
      "goles_home": 0,
-     "goles_away": 1,
+     "goles_away": 2,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:11:07.504990+00:00"
+     "timestamp": "2026-12-26T18:23:07.509999+00:00"
     },
     {
-     "minuto": "27'",
+     "minuto": "39'",
      "xg_home": 0.1,
-     "xg_away": 0.43,
+     "xg_away": 0.62,
      "goles_home": 0,
-     "goles_away": 1,
+     "goles_away": 2,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-26T18:13:07.855441+00:00"
+     "timestamp": "2026-12-26T18:25:07.680097+00:00"
     }
    ],
    "resultado_final": null
