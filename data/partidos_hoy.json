@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T01:44:39.000736+00:00",
+ "generado": "2026-12-26T08:33:25.910291+00:00",
  "total": 26,
  "partidos": [
   {
@@ -158,8 +158,8 @@
    "home_id": "5786",
    "away_id": "3610",
    "hora_utc": "15:00",
-   "favorito": "KV Kortrijk",
-   "favorito_es_local": true,
+   "favorito": "Cercle Brugge KSV",
+   "favorito_es_local": false,
    "seleccionado_en": "2026-12-25T01:45:36.795642+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
