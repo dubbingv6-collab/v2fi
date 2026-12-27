@@ -1,0 +1,32 @@
+[
+ {
+  "fixture_id": "401878737",
+  "fecha": "2026-12-26",
+  "liga": "Premier League",
+  "local": "Aston Villa",
+  "visitante": "Leeds United",
+  "goles_local": 2,
+  "goles_visitante": 0,
+  "xg_final_home": null,
+  "xg_final_away": null,
+  "favorito": "Aston Villa",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878906",
+  "fecha": "2026-12-26",
+  "liga": "Jupiler Pro League",
+  "local": "Club Brugge",
+  "visitante": "Royal Charleroi SC",
+  "goles_local": 2,
+  "goles_visitante": 2,
+  "xg_final_home": null,
+  "xg_final_away": null,
+  "favorito": "Club Brugge",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ }
+]

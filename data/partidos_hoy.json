@@ -1,29 +1,8 @@
 {
  "fecha": "2026-12-27",
- "generado": "2026-12-27T19:55:18.355646+00:00",
- "total": 29,
+ "generado": "2026-12-27T20:07:18.372496+00:00",
+ "total": 27,
  "partidos": [
-  {
-   "fixture_id": "401878737",
-   "fecha_utc": "2026-12-26T12:30Z",
-   "liga_slug": "eng.1",
-   "liga": "Premier League",
-   "liga_pais": "England",
-   "local": "Aston Villa",
-   "visitante": "Leeds United",
-   "home_id": "362",
-   "away_id": "357",
-   "hora_utc": "12:30",
-   "favorito": "Aston Villa",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-25T01:45:36.795592+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 2,
-    "goles_away": 0
-   }
-  },
   {
    "fixture_id": "401879197",
    "fecha_utc": "2026-12-26T15:00Z",
@@ -489,27 +468,6 @@
    ],
    "resultado_final": {
     "goles_home": 1,
-    "goles_away": 2
-   }
-  },
-  {
-   "fixture_id": "401878906",
-   "fecha_utc": "2026-12-26T12:30Z",
-   "liga_slug": "bel.1",
-   "liga": "Jupiler Pro League",
-   "liga_pais": "Belgium",
-   "local": "Club Brugge",
-   "visitante": "Royal Charleroi SC",
-   "home_id": "570",
-   "away_id": "3616",
-   "hora_utc": "12:30",
-   "favorito": "Club Brugge",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-25T01:45:36.795638+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 2,
     "goles_away": 2
    }
   },
@@ -1047,25 +1005,25 @@
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-27T19:51:18.457354+00:00"
+     "timestamp": "2026-12-27T20:03:18.323189+00:00"
     },
     {
-     "minuto": "45'+1'",
+     "minuto": "48'",
      "xg_home": 0.26,
      "xg_away": 0.46,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-27T19:53:18.354126+00:00"
+     "timestamp": "2026-12-27T20:05:18.267928+00:00"
     },
     {
-     "minuto": "45'+1'",
+     "minuto": "50'",
      "xg_home": 0.26,
      "xg_away": 0.46,
      "goles_home": 0,
      "goles_away": 0,
      "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-27T19:55:18.354920+00:00"
+     "timestamp": "2026-12-27T20:07:18.371721+00:00"
     }
    ],
    "resultado_final": null
@@ -1234,31 +1192,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "78'",
-     "xg_home": 0.66,
-     "xg_away": 0.24,
+     "minuto": "90'",
+     "xg_home": 0.89,
+     "xg_away": 0.49,
      "goles_home": 2,
-     "goles_away": 0,
+     "goles_away": 1,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-27T19:51:18.457561+00:00"
+     "timestamp": "2026-12-27T20:03:18.323427+00:00"
     },
     {
-     "minuto": "80'",
-     "xg_home": 0.66,
-     "xg_away": 0.27,
+     "minuto": "90'+2'",
+     "xg_home": 0.89,
+     "xg_away": 0.49,
      "goles_home": 2,
-     "goles_away": 0,
+     "goles_away": 1,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-27T19:53:18.354331+00:00"
+     "timestamp": "2026-12-27T20:05:18.268139+00:00"
     },
     {
-     "minuto": "82'",
-     "xg_home": 0.69,
-     "xg_away": 0.27,
+     "minuto": "90'+4'",
+     "xg_home": 0.89,
+     "xg_away": 0.49,
      "goles_home": 2,
-     "goles_away": 0,
+     "goles_away": 1,
      "fuente_xg": "estimado",
-     "timestamp": "2026-12-27T19:55:18.355131+00:00"
+     "timestamp": "2026-12-27T20:07:18.371952+00:00"
     }
    ],
    "resultado_final": null
