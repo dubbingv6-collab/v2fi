@@ -382,5 +382,50 @@
   "favorito_es_local": false,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878732",
+  "fecha": "2026-12-26",
+  "liga": "Premier League",
+  "local": "Newcastle United",
+  "visitante": "Manchester City",
+  "goles_local": 1,
+  "goles_visitante": 2,
+  "xg_final_home": 2.11,
+  "xg_final_away": 2.35,
+  "favorito": "Manchester City",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878899",
+  "fecha": "2026-12-26",
+  "liga": "Jupiler Pro League",
+  "local": "RAAL La Louvière",
+  "visitante": "Waasland-Beveren",
+  "goles_local": 0,
+  "goles_visitante": 1,
+  "xg_final_home": 0.58,
+  "xg_final_away": 0.46,
+  "favorito": "Waasland-Beveren",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878898",
+  "fecha": "2026-12-26",
+  "liga": "Jupiler Pro League",
+  "local": "Standard Liege",
+  "visitante": "Union St.-Gilloise",
+  "goles_local": 0,
+  "goles_visitante": 3,
+  "xg_final_home": 0.07,
+  "xg_final_away": 1.41,
+  "favorito": "Union St.-Gilloise",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]
