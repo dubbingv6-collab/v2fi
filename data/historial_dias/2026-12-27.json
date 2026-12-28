@@ -1,0 +1,17 @@
+[
+ {
+  "fixture_id": "401878736",
+  "fecha": "2026-12-27",
+  "liga": "Premier League",
+  "local": "Coventry City",
+  "visitante": "Chelsea",
+  "goles_local": 1,
+  "goles_visitante": 3,
+  "xg_final_home": null,
+  "xg_final_away": null,
+  "favorito": "Chelsea",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ }
+]

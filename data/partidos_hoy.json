@@ -1,29 +1,8 @@
 {
  "fecha": "2026-12-28",
- "generado": "2026-12-28T09:42:37.390013+00:00",
- "total": 17,
+ "generado": "2026-12-28T20:56:45.556190+00:00",
+ "total": 14,
  "partidos": [
-  {
-   "fixture_id": "401878736",
-   "fecha_utc": "2026-12-27T14:00Z",
-   "liga_slug": "eng.1",
-   "liga": "Premier League",
-   "liga_pais": "England",
-   "local": "Coventry City",
-   "visitante": "Chelsea",
-   "home_id": "388",
-   "away_id": "363",
-   "hora_utc": "14:00",
-   "favorito": "Chelsea",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-26T01:44:38.999080+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 1,
-    "goles_away": 3
-   }
-  },
   {
    "fixture_id": "401879195",
    "fecha_utc": "2026-12-27T16:30Z",
@@ -172,24 +151,6 @@
    }
   },
   {
-   "fixture_id": "401878901",
-   "fecha_utc": "2026-12-27T12:30Z",
-   "liga_slug": "bel.1",
-   "liga": "Jupiler Pro League",
-   "liga_pais": "Belgium",
-   "local": "Anderlecht",
-   "visitante": "Sint-Truidense",
-   "home_id": "441",
-   "away_id": "936",
-   "hora_utc": "12:30",
-   "favorito": "Anderlecht",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-26T01:44:38.999119+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
-  },
-  {
    "fixture_id": "401878905",
    "fecha_utc": "2026-12-27T15:00Z",
    "liga_slug": "bel.1",
@@ -319,24 +280,6 @@
    }
   },
   {
-   "fixture_id": "401878299",
-   "fecha_utc": "2026-12-27T12:00Z",
-   "liga_slug": "sco.1",
-   "liga": "Scottish Premiership",
-   "liga_pais": "Scotland",
-   "local": "Heart of Midlothian",
-   "visitante": "Hibernian",
-   "home_id": "262",
-   "away_id": "258",
-   "hora_utc": "12:00",
-   "favorito": "Heart of Midlothian",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-26T01:44:38.999139+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": null
-  },
-  {
    "fixture_id": "401885354",
    "fecha_utc": "2026-12-28T18:00Z",
    "liga_slug": "por.1",
@@ -352,7 +295,10 @@
    "seleccionado_en": "2026-12-27T02:51:44.636371+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 0,
+    "goles_away": 2
+   }
   },
   {
    "fixture_id": "401885355",
@@ -370,7 +316,10 @@
    "seleccionado_en": "2026-12-27T02:51:44.636392+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 1
+   }
   },
   {
    "fixture_id": "401885352",
@@ -387,7 +336,35 @@
    "favorito_es_local": true,
    "seleccionado_en": "2026-12-27T02:51:44.636398+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "4'",
+     "xg_home": 0.0,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-28T20:52:45.528090+00:00"
+    },
+    {
+     "minuto": "6'",
+     "xg_home": 0.0,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-28T20:54:45.570047+00:00"
+    },
+    {
+     "minuto": "8'",
+     "xg_home": 0.0,
+     "xg_away": 0.0,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "estimado",
+     "timestamp": "2026-12-28T20:56:45.555473+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
