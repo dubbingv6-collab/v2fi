@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "generado": "2026-12-28T20:56:45.556190+00:00",
+ "generado": "2026-12-28T21:08:45.567227+00:00",
  "total": 14,
  "partidos": [
   {
@@ -338,31 +338,31 @@
    "alertas_enviadas": [],
    "snapshots": [
     {
-     "minuto": "4'",
-     "xg_home": 0.0,
+     "minuto": "17'",
+     "xg_home": 0.09,
      "xg_away": 0.0,
-     "goles_home": 0,
+     "goles_home": 1,
      "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-28T20:52:45.528090+00:00"
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-28T21:04:46.175668+00:00"
     },
     {
-     "minuto": "6'",
-     "xg_home": 0.0,
+     "minuto": "19'",
+     "xg_home": 0.09,
      "xg_away": 0.0,
-     "goles_home": 0,
+     "goles_home": 1,
      "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-28T20:54:45.570047+00:00"
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-28T21:06:45.730398+00:00"
     },
     {
-     "minuto": "8'",
-     "xg_home": 0.0,
+     "minuto": "21'",
+     "xg_home": 0.09,
      "xg_away": 0.0,
-     "goles_home": 0,
+     "goles_home": 1,
      "goles_away": 0,
-     "fuente_xg": "estimado",
-     "timestamp": "2026-12-28T20:56:45.555473+00:00"
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-28T21:08:45.566440+00:00"
     }
    ],
    "resultado_final": null
