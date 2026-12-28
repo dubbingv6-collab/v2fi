@@ -260,5 +260,127 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878733",
+  "fecha": "2026-12-26",
+  "liga": "Premier League",
+  "local": "Hull City",
+  "visitante": "Liverpool",
+  "goles_local": 1,
+  "goles_visitante": 1,
+  "xg_final_home": 1.34,
+  "xg_final_away": 3.07,
+  "favorito": "Liverpool",
+  "favorito_es_local": false,
+  "alertas_enviadas": [
+   {
+    "tipo": "dominancia_xg",
+    "emoji": "🟠",
+    "minuto": "21'",
+    "xg_home": 0.0,
+    "xg_away": 1.16,
+    "xg_diff_envio": 1.16,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 1
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-26T17:51:07.979608+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "dominancia_xg",
+    "emoji": "🟠",
+    "minuto": "37'",
+    "xg_home": 0.33,
+    "xg_away": 1.53,
+    "xg_diff_envio": 1.2,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 1
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-26T18:07:07.796442+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "dominancia_xg",
+    "emoji": "🟠",
+    "minuto": "43'",
+    "xg_home": 0.35,
+    "xg_away": 2.08,
+    "xg_diff_envio": 1.73,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 2
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 0,
+    "enviada_en": "2026-12-26T18:13:07.854913+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "49'",
+    "xg_home": 0.35,
+    "xg_away": 2.49,
+    "xg_diff_envio": 2.14,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 3
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-26T18:37:07.775543+00:00",
+    "resuelta": true,
+    "resultado": "fallo_rival",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 4
+ },
+ {
+  "fixture_id": "401878902",
+  "fecha": "2026-12-26",
+  "liga": "Jupiler Pro League",
+  "local": "OH Leuven",
+  "visitante": "KVC Westerlo",
+  "goles_local": 0,
+  "goles_visitante": 0,
+  "xg_final_home": 0.58,
+  "xg_final_away": 0.45,
+  "favorito": "OH Leuven",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401878298",
+  "fecha": "2026-12-26",
+  "liga": "Scottish Premiership",
+  "local": "Kilmarnock",
+  "visitante": "Rangers",
+  "goles_local": 1,
+  "goles_visitante": 4,
+  "xg_final_home": 0.53,
+  "xg_final_away": 1.0,
+  "favorito": "Rangers",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]
