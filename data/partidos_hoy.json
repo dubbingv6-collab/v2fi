@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "generado": "2026-12-29T12:22:34.163261+00:00",
+ "generado": "2026-12-29T20:26:27.944830+00:00",
  "total": 22,
  "partidos": [
   {
@@ -108,8 +108,38 @@
    "favorito": "Leeds United",
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-28T01:39:55.511381+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
+   "alertas_enviadas": [
+    {
+     "tipo": "ampliacion",
+     "emoji": "🔵",
+     "minuto": "45'+4'",
+     "xg_home": 0.07,
+     "xg_away": 2.32,
+     "xg_diff_envio": 2.25,
+     "equipo_dominante": "away",
+     "grandes_ocasiones": {
+      "home": 0,
+      "away": 3
+     },
+     "goles_home_envio": 0,
+     "goles_away_envio": 3,
+     "enviada_en": "2026-12-29T20:26:27.940718+00:00",
+     "resuelta": false,
+     "resultado": null,
+     "fuente_xg": "coordenadas"
+    }
+   ],
+   "snapshots": [
+    {
+     "minuto": "45'+4'",
+     "xg_home": 0.07,
+     "xg_away": 2.32,
+     "goles_home": 0,
+     "goles_away": 3,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-29T20:26:27.940965+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -127,7 +157,17 @@
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-28T01:39:55.511400+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "45'+2'",
+     "xg_home": 0.14,
+     "xg_away": 1.89,
+     "goles_home": 1,
+     "goles_away": 1,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-29T20:26:27.941353+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -145,7 +185,17 @@
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-28T01:39:55.511407+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "10'",
+     "xg_home": 0.0,
+     "xg_away": 0.03,
+     "goles_home": 0,
+     "goles_away": 0,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-29T20:26:27.941488+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -163,7 +213,17 @@
    "favorito_es_local": false,
    "seleccionado_en": "2026-12-28T01:39:55.511412+00:00",
    "alertas_enviadas": [],
-   "snapshots": [],
+   "snapshots": [
+    {
+     "minuto": "82'",
+     "xg_home": 1.29,
+     "xg_away": 1.05,
+     "goles_home": 1,
+     "goles_away": 2,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2026-12-29T20:26:27.941705+00:00"
+    }
+   ],
    "resultado_final": null
   },
   {
@@ -285,8 +345,8 @@
    "home_id": "362",
    "away_id": "364",
    "hora_utc": "20:15",
-   "favorito": "Liverpool",
-   "favorito_es_local": false,
+   "favorito": "Aston Villa",
+   "favorito_es_local": true,
    "seleccionado_en": "2026-12-29T03:38:17.504806+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
