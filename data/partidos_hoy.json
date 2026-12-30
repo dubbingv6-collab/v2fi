@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-30",
- "generado": "2026-12-30T08:38:07.313907+00:00",
+ "generado": "2026-12-30T16:56:54.776379+00:00",
  "total": 19,
  "partidos": [
   {
@@ -444,8 +444,8 @@
    "home_id": "12216",
    "away_id": "21613",
    "hora_utc": "20:15",
-   "favorito": "Estoril",
-   "favorito_es_local": true,
+   "favorito": "Alverca",
+   "favorito_es_local": false,
    "seleccionado_en": "2026-12-29T03:38:17.504815+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
