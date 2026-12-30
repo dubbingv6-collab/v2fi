@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-30",
- "generado": "2026-12-30T16:56:54.776379+00:00",
+ "generado": "2026-12-30T22:44:47.788024+00:00",
  "total": 19,
  "partidos": [
   {
@@ -413,7 +413,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504806+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 2,
+    "goles_away": 5
+   }
   },
   {
    "fixture_id": "401879189",
@@ -431,7 +434,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504810+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 0,
+    "goles_away": 4
+   }
   },
   {
    "fixture_id": "401885356",
@@ -449,7 +455,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504815+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 1
+   }
   },
   {
    "fixture_id": "401878296",
@@ -467,7 +476,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504820+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 1
+   }
   },
   {
    "fixture_id": "401878295",
@@ -485,7 +497,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504824+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 2
+   }
   },
   {
    "fixture_id": "401878294",
@@ -503,7 +518,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504832+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 1,
+    "goles_away": 0
+   }
   },
   {
    "fixture_id": "401878293",
@@ -521,7 +539,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504837+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 2,
+    "goles_away": 1
+   }
   },
   {
    "fixture_id": "401878292",
@@ -539,7 +560,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504841+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 3,
+    "goles_away": 0
+   }
   },
   {
    "fixture_id": "401878291",
@@ -557,7 +581,10 @@
    "seleccionado_en": "2026-12-29T03:38:17.504845+00:00",
    "alertas_enviadas": [],
    "snapshots": [],
-   "resultado_final": null
+   "resultado_final": {
+    "goles_home": 0,
+    "goles_away": 0
+   }
   }
  ]
 }
