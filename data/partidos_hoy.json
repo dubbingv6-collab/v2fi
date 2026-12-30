@@ -1,50 +1,8 @@
 {
- "fecha": "2026-12-29",
- "generado": "2026-12-29T22:46:22.416227+00:00",
- "total": 22,
+ "fecha": "2026-12-30",
+ "generado": "2026-12-30T01:34:13.181767+00:00",
+ "total": 20,
  "partidos": [
-  {
-   "fixture_id": "401885354",
-   "fecha_utc": "2026-12-28T18:00Z",
-   "liga_slug": "por.1",
-   "liga": "Liga Portugal",
-   "liga_pais": "Portugal",
-   "local": "Maritimo",
-   "visitante": "Braga",
-   "home_id": "552",
-   "away_id": "2994",
-   "hora_utc": "18:00",
-   "favorito": "Braga",
-   "favorito_es_local": false,
-   "seleccionado_en": "2026-12-27T02:51:44.636371+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 0,
-    "goles_away": 2
-   }
-  },
-  {
-   "fixture_id": "401885355",
-   "fecha_utc": "2026-12-28T18:45Z",
-   "liga_slug": "por.1",
-   "liga": "Liga Portugal",
-   "liga_pais": "Portugal",
-   "local": "Gil Vicente",
-   "visitante": "Arouca",
-   "home_id": "3699",
-   "away_id": "15784",
-   "hora_utc": "18:45",
-   "favorito": "Gil Vicente",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-27T02:51:44.636392+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [],
-   "resultado_final": {
-    "goles_home": 1,
-    "goles_away": 1
-   }
-  },
   {
    "fixture_id": "401885352",
    "fecha_utc": "2026-12-28T20:45Z",

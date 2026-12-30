@@ -1,0 +1,32 @@
+[
+ {
+  "fixture_id": "401885354",
+  "fecha": "2026-12-28",
+  "liga": "Liga Portugal",
+  "local": "Maritimo",
+  "visitante": "Braga",
+  "goles_local": 0,
+  "goles_visitante": 2,
+  "xg_final_home": null,
+  "xg_final_away": null,
+  "favorito": "Braga",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401885355",
+  "fecha": "2026-12-28",
+  "liga": "Liga Portugal",
+  "local": "Gil Vicente",
+  "visitante": "Arouca",
+  "goles_local": 1,
+  "goles_visitante": 1,
+  "xg_final_home": null,
+  "xg_final_away": null,
+  "favorito": "Gil Vicente",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ }
+]
