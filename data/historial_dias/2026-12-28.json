@@ -28,5 +28,20 @@
   "favorito_es_local": true,
   "alertas_enviadas": [],
   "total_alertas": 0
+ },
+ {
+  "fixture_id": "401885352",
+  "fecha": "2026-12-28",
+  "liga": "Liga Portugal",
+  "local": "FC Porto",
+  "visitante": "C.D. Nacional",
+  "goles_local": 3,
+  "goles_visitante": 1,
+  "xg_final_home": 1.53,
+  "xg_final_away": 1.05,
+  "favorito": "FC Porto",
+  "favorito_es_local": true,
+  "alertas_enviadas": [],
+  "total_alertas": 0
  }
 ]

@@ -1,57 +1,8 @@
 {
  "fecha": "2026-12-30",
- "generado": "2026-12-30T01:34:13.181767+00:00",
- "total": 20,
+ "generado": "2026-12-30T08:38:07.313907+00:00",
+ "total": 19,
  "partidos": [
-  {
-   "fixture_id": "401885352",
-   "fecha_utc": "2026-12-28T20:45Z",
-   "liga_slug": "por.1",
-   "liga": "Liga Portugal",
-   "liga_pais": "Portugal",
-   "local": "FC Porto",
-   "visitante": "C.D. Nacional",
-   "home_id": "437",
-   "away_id": "3472",
-   "hora_utc": "20:45",
-   "favorito": "FC Porto",
-   "favorito_es_local": true,
-   "seleccionado_en": "2026-12-27T02:51:44.636398+00:00",
-   "alertas_enviadas": [],
-   "snapshots": [
-    {
-     "minuto": "87'",
-     "xg_home": 1.46,
-     "xg_away": 1.05,
-     "goles_home": 3,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-28T22:32:45.537290+00:00"
-    },
-    {
-     "minuto": "90'",
-     "xg_home": 1.56,
-     "xg_away": 1.05,
-     "goles_home": 3,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-28T22:34:45.573196+00:00"
-    },
-    {
-     "minuto": "90'+2'",
-     "xg_home": 1.53,
-     "xg_away": 1.05,
-     "goles_home": 3,
-     "goles_away": 1,
-     "fuente_xg": "coordenadas",
-     "timestamp": "2026-12-28T22:36:45.534989+00:00"
-    }
-   ],
-   "resultado_final": {
-    "goles_home": 3,
-    "goles_away": 1
-   }
-  },
   {
    "fixture_id": "401879190",
    "fecha_utc": "2026-12-29T19:30Z",
