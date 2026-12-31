@@ -1,0 +1,136 @@
+[
+ {
+  "fixture_id": "401879190",
+  "fecha": "2026-12-29",
+  "liga": "Premier League",
+  "local": "Hull City",
+  "visitante": "Leeds United",
+  "goles_local": 0,
+  "goles_visitante": 5,
+  "xg_final_home": 0.33,
+  "xg_final_away": 2.89,
+  "favorito": "Leeds United",
+  "favorito_es_local": false,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "45'+4'",
+    "xg_home": 0.07,
+    "xg_away": 2.32,
+    "xg_diff_envio": 2.25,
+    "equipo_dominante": "away",
+    "grandes_ocasiones": {
+     "home": 0,
+     "away": 3
+    },
+    "goles_home_envio": 0,
+    "goles_away_envio": 3,
+    "enviada_en": "2026-12-29T20:26:27.940718+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 1
+ },
+ {
+  "fixture_id": "401879186",
+  "fecha": "2026-12-29",
+  "liga": "Premier League",
+  "local": "Tottenham Hotspur",
+  "visitante": "Brighton & Hove Albion",
+  "goles_local": 1,
+  "goles_visitante": 1,
+  "xg_final_home": 1.47,
+  "xg_final_away": 2.03,
+  "favorito": "Brighton & Hove Albion",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401879192",
+  "fecha": "2026-12-29",
+  "liga": "Premier League",
+  "local": "Everton",
+  "visitante": "Manchester City",
+  "goles_local": 0,
+  "goles_visitante": 0,
+  "xg_final_home": 0.8,
+  "xg_final_away": 0.77,
+  "favorito": "Manchester City",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401885357",
+  "fecha": "2026-12-29",
+  "liga": "Liga Portugal",
+  "local": "Casa Pia",
+  "visitante": "FC Famalicao",
+  "goles_local": 2,
+  "goles_visitante": 2,
+  "xg_final_home": 2.26,
+  "xg_final_away": 1.26,
+  "favorito": "FC Famalicao",
+  "favorito_es_local": false,
+  "alertas_enviadas": [],
+  "total_alertas": 0
+ },
+ {
+  "fixture_id": "401885350",
+  "fecha": "2026-12-29",
+  "liga": "Liga Portugal",
+  "local": "Benfica",
+  "visitante": "Sporting CP",
+  "goles_local": 3,
+  "goles_visitante": 1,
+  "xg_final_home": 4.08,
+  "xg_final_away": 1.4,
+  "favorito": "Benfica",
+  "favorito_es_local": true,
+  "alertas_enviadas": [
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "36'",
+    "xg_home": 2.23,
+    "xg_away": 0.28,
+    "xg_diff_envio": 1.95,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 3,
+     "away": 0
+    },
+    "goles_home_envio": 2,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-29T21:26:21.563142+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   },
+   {
+    "tipo": "ampliacion",
+    "emoji": "🔵",
+    "minuto": "44'",
+    "xg_home": 3.36,
+    "xg_away": 0.37,
+    "xg_diff_envio": 2.99,
+    "equipo_dominante": "home",
+    "grandes_ocasiones": {
+     "home": 4,
+     "away": 0
+    },
+    "goles_home_envio": 2,
+    "goles_away_envio": 1,
+    "enviada_en": "2026-12-29T21:34:21.273319+00:00",
+    "resuelta": true,
+    "resultado": "acierto",
+    "fuente_xg": "coordenadas"
+   }
+  ],
+  "total_alertas": 2
+ }
+]
