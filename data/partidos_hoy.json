@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-02",
- "generado": "2027-01-02T13:32:14.647750+00:00",
+ "generado": "2027-01-02T13:34:14.960046+00:00",
  "total": 47,
  "partidos": [
   {
@@ -74,6 +74,15 @@
      "goles_away": 0,
      "fuente_xg": "coordenadas",
      "timestamp": "2027-01-02T13:32:14.644978+00:00"
+    },
+    {
+     "minuto": "46'",
+     "xg_home": 1.51,
+     "xg_away": 0.7,
+     "goles_home": 1,
+     "goles_away": 0,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2027-01-02T13:34:14.407689+00:00"
     }
    ],
    "resultado_final": null
@@ -200,7 +209,27 @@
    "favorito": "Atlético Madrid",
    "favorito_es_local": false,
    "seleccionado_en": "2027-01-01T01:37:49.805449+00:00",
-   "alertas_enviadas": [],
+   "alertas_enviadas": [
+    {
+     "tipo": "ampliacion",
+     "emoji": "🔵",
+     "minuto": "34'",
+     "xg_home": 0.05,
+     "xg_away": 0.88,
+     "xg_diff_envio": 0.83,
+     "equipo_dominante": "away",
+     "grandes_ocasiones": {
+      "home": 0,
+      "away": 1
+     },
+     "goles_home_envio": 0,
+     "goles_away_envio": 1,
+     "enviada_en": "2027-01-02T13:34:14.957349+00:00",
+     "resuelta": false,
+     "resultado": null,
+     "fuente_xg": "coordenadas"
+    }
+   ],
    "snapshots": [
     {
      "minuto": "30'",
@@ -219,6 +248,15 @@
      "goles_away": 1,
      "fuente_xg": "coordenadas",
      "timestamp": "2027-01-02T13:32:14.645305+00:00"
+    },
+    {
+     "minuto": "34'",
+     "xg_home": 0.05,
+     "xg_away": 0.88,
+     "goles_home": 0,
+     "goles_away": 1,
+     "fuente_xg": "coordenadas",
+     "timestamp": "2027-01-02T13:34:14.957566+00:00"
     }
    ],
    "resultado_final": null
@@ -511,6 +549,15 @@
      "goles_away": 1,
      "fuente_xg": "estimado",
      "timestamp": "2027-01-02T13:32:14.645539+00:00"
+    },
+    {
+     "minuto": "45'+3'",
+     "xg_home": 0.23,
+     "xg_away": 0.36,
+     "goles_home": 1,
+     "goles_away": 1,
+     "fuente_xg": "estimado",
+     "timestamp": "2027-01-02T13:34:14.957811+00:00"
     }
    ],
    "resultado_final": null
